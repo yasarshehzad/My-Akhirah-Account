@@ -1,0 +1,30 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.9.3
+2 info using node@v22.18.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/yasarshehzad/Documents/My Projects/Pivot2Tech/My Akhirah Account/My-Akhirah-Account/node_modules/esbuild/lib/npm-install/.npmrc
+5 silly config load:file:/Users/yasarshehzad/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install @esbuild/darwin-arm64@0.27.0
+8 verbose argv "install" "--loglevel" "error" "--prefer-offline" "--no-audit" "--progress" "false" "@esbuild/darwin-arm64@0.27.0"
+9 verbose logfile logs-max:10 dir:/Users/yasarshehzad/Documents/My Projects/Pivot2Tech/My Akhirah Account/My-Akhirah-Account/.npm-cache/_logs/2026-05-04T09_03_41_933Z-
+10 verbose logfile /Users/yasarshehzad/Documents/My Projects/Pivot2Tech/My Akhirah Account/My-Akhirah-Account/.npm-cache/_logs/2026-05-04T09_03_41_933Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest @esbuild/darwin-arm64@0.27.0
+15 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fdarwin-arm64 cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/@esbuild%2fdarwin-arm64 341ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/@esbuild%2fdarwin-arm64 set size:undefined disposed:false
+18 silly placeDep ROOT @esbuild/darwin-arm64@0.27.0 OK for:  want: 0.27.0
+19 silly reify moves {}
+20 http cache @esbuild/darwin-arm64@https://registry.npmjs.org/@esbuild/darwin-arm64/-/darwin-arm64-0.27.0.tgz 0ms (cache hit)
+21 silly tarball no local data for @esbuild/darwin-arm64@https://registry.npmjs.org/@esbuild/darwin-arm64/-/darwin-arm64-0.27.0.tgz. Extracting by manifest.
+22 http fetch GET 200 https://registry.npmjs.org/@esbuild/darwin-arm64/-/darwin-arm64-0.27.0.tgz 2023ms (cache miss)
+23 silly ADD node_modules/@esbuild/darwin-arm64
+24 verbose cwd /Users/yasarshehzad/Documents/My Projects/Pivot2Tech/My Akhirah Account/My-Akhirah-Account/node_modules/esbuild/lib/npm-install
+25 verbose os Darwin 25.2.0
+26 verbose node v22.18.0
+27 verbose npm  v10.9.3
+28 verbose exit 0
+29 info ok
