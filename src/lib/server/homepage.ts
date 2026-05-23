@@ -8,7 +8,7 @@ const fallbackHomepage: HomepagePayload = {
     title: "Zakat is our Sacred Duty",
     subtitle:
       "Transform lives through the power of giving. Join us in building a better future for communities in need around the world.",
-    ctaText: "Donate Now",
+    ctaText: "Donate",
     ctaHref: "/donate",
     secondaryCtaText: "Learn More",
     secondaryCtaHref: "/about",

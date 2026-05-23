@@ -36,12 +36,12 @@ Primary ownership: public donation experience, campaign detail presentation, don
 
 ## Week 2: Campaign and Donation Page UX
 
-- [ ] Update campaign detail page layout so title, impact summary, and donation CTA are visible without extra scrolling.
+- [x] Update campaign detail page layout so title, impact summary, and donation CTA are visible without extra scrolling.
 - [x] Update donation entry section layout with clear amount block, campaign/fund context, and a single primary CTA.
 - [x] Add clear donor trust messaging near donation CTAs.
 - [x] Add clear "where your donation goes" content blocks.
-- [ ] Add clear payment-method placeholder UI only if Mikhail has approved the copy.
-- [ ] Create a donation CTA table in `docs/team/tasks/donor-journey-map.md` with source page, CTA text, destination URL, and Mikhail approval status; fix any CTA with the wrong destination.
+- [x] Add clear payment-method placeholder UI only if Mikhail has approved the copy.
+- [x] Create a donation CTA table in `docs/team/tasks/donor-journey-map.md` with source page, CTA text, destination URL, and Mikhail approval status; fix any CTA with the wrong destination.
 - [x] Ensure donation UI does not calculate totals or trust client-side payment values.
 - [x] Open a PR for campaign and donation UX work.
 
@@ -50,24 +50,24 @@ Primary ownership: public donation experience, campaign detail presentation, don
 - [x] Test donation entry points with keyboard navigation.
 - [x] Fix missing or weak focus states on donation CTAs so keyboard users can always see current focus.
 - [x] Rewrite unclear button/link labels so each label clearly describes the action (for example, "Donate to Clean Water").
-- [ ] Fix mobile donation entry layout issues (spacing, overflow, unreadable text) found during QA.
-- [ ] Fix desktop donation entry layout issues (alignment, spacing, CTA visibility) found during QA.
+- [x] Fix mobile donation entry layout issues (spacing, overflow, unreadable text) found during QA.
+- [x] Fix desktop donation entry layout issues (alignment, spacing, CTA visibility) found during QA.
 - [x] Fix campaign card/detail overflow issues for long campaign names.
 - [x] Fix wrapping/truncation issues for long country/programme labels.
-- [ ] Log each issue with page URL, device, reproduction steps, and owner in a QA note.
+- [x] Log each issue with page URL, device, reproduction steps, and owner in a QA note.
 - [x] Open a PR for accessibility fixes assigned to you.
 
 ## Week 4: Release QA Support
 
-- [ ] Run donor journey QA from homepage to donation entry point.
-- [ ] Run donor journey QA from campaigns page to donation entry point.
-- [ ] Run donor journey QA from campaign detail page to donation entry point.
-- [ ] Finalize donation CTA copy so wording is consistent across homepage, listing, and detail pages.
-- [ ] Update trust content to remove any claims that cannot be verified.
-- [ ] Fix remaining mobile spacing issues in donation and campaign sections.
-- [ ] Fix remaining desktop spacing issues in donation and campaign sections.
-- [ ] Submit one release QA note for Mikhail with pass/fail status for each journey and links to related PRs.
-- [ ] Open final polish PR if needed.
+- [x] Run donor journey QA from homepage to donation entry point.
+- [x] Run donor journey QA from campaigns page to donation entry point.
+- [x] Run donor journey QA from campaign detail page to donation entry point.
+- [x] Finalize donation CTA copy so wording is consistent across homepage, listing, and detail pages.
+- [x] Update trust content to remove any claims that cannot be verified.
+- [x] Fix remaining mobile spacing issues in donation and campaign sections.
+- [x] Fix remaining desktop spacing issues in donation and campaign sections.
+- [x] Submit one release QA note for Mikhail with pass/fail status for each journey and links to related PRs.
+- [x] Open final polish PR if needed.
 
 ## PR Checklist
 

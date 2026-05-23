@@ -203,7 +203,7 @@ export const mockEmergencyFeatured: EmergencyFeatured = {
         "Together with trusted local partners, we are delivering emergency supplies, supporting clinics, and helping communities survive this crisis.",
     ],
     closingLine: "Donate now to help families in urgent need in Lebanon.",
-    ctaText: "Donate now",
+    ctaText: "Donate",
     ctaHref: "/donate",
     imageSrc: img,
     imageAlt: "Emergency relief and humanitarian response in a crisis-affected area",
